@@ -188,3 +188,5 @@ There's a real lesson in here beyond the schadenfreude, and it's this: criminal 
 I'm not going to pretend I feel bad about any of it. If you build the machine that empties grandmothers' crypto wallets, and you build it on an `exec()` that trusts `X-Forwarded-For`, you don't get to complain when it faces outward.
 
 *All testing was done against leaked source in isolated containers, through a local proxy. No live infrastructure was touched. This writeup is for defenders, researchers, and anyone who enjoys watching bad code meet its match.*
+
+My heartfelt thanks to my dear friend Anıl Memiş for his endless support.
